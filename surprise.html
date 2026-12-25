@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surprise Memories! 📸</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top, #1b2735 0%, #090a0f 100%);
+      color: #fff;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    h1 { color: #ffd166; font-size: 1.8rem; margin-bottom: 8px; }
+    .subtitle { color: #d0d7de; margin-bottom: 28px; font-size: 0.98rem; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 800px;
+      margin: 0 auto 32px;
+    }
+    .photo-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 209, 102, 0.35);
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      transition: transform 0.25s ease;
+    }
+    .photo-card:hover { transform: translateY(-5px); }
+    .photo-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+    .caption {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #f1f5f9;
+    }
+    .back-btn {
+      display: inline-block;
+      padding: 10px 22px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffd166;
+      text-decoration: none;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 209, 102, 0.4);
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+    .back-btn:hover { background: rgba(255, 209, 102, 0.2); }
+  </style>
+</head>
+<body>
+  <h1> wait a second🎄✨</h1>
+  <p class="subtitle">khikhikhikhikhikhikhikhi.</p>
+
+  <div class="gallery">
+    <!-- Photo 1 (Santa hat wali photo) -->
+    <div class="photo-card">
+      <img src="photo1.jpg" alt="Christmas Puchkiiii">
+      <p class="caption">Santa Puchkiiii! 🎅✨</p>
+    </div>
+
+    <!-- Photo 2 (Aur photo add karni ho toh yeh block copy karo) -->
+    <div class="photo-card">
+      <img src="photo2.jpg" alt="Memory 2">
+      <p class="caption">Best memory of 2026! 📸</p>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Back to Gift Box</a>
+</body>
+</html>
