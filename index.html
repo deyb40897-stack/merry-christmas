@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Secret Christmas Gift 🎄</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top, #1b2735 0%, #090a0f 100%);
+      color: #fff;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 36px 28px;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      position: relative;
+      z-index: 2;
+    }
+    h1 { font-size: 1.6rem; margin-bottom: 10px; }
+    p { color: #d0d7de; font-size: 0.98rem; line-height: 1.5; }
+    .gift-btn {
+      font-size: 4.5rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      margin: 24px 0;
+      transition: transform 0.25s ease;
+      filter: drop-shadow(0 8px 16px rgba(255, 215, 0, 0.25));
+    }
+    .gift-btn:hover { transform: scale(1.15) rotate(-5deg); }
+    .gift-btn:active { transform: scale(0.95); }
+    .secret {
+      display: none;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      animation: fadeIn 0.6s ease forwards;
+    }
+    .secret h2 { color: #ffd166; margin-bottom: 10px; font-size: 1.35rem; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .flake {
+      position: fixed;
+      top: -10px;
+      color: #fff;
+      opacity: 0.7;
+      user-select: none;
+      pointer-events: none;
+      animation: fall linear infinite;
+    }
+    @keyframes fall {
+      to { transform: translateY(105vh); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>hiiiii [chutki] 🎄</h1>
+    <p>Santa ne kaha is saal physical gift ka budget tight hai... toh yeh digital mystery box bheja hai. Tap karke kholo!</p>
+
+    <button class="gift-btn" id="openBtn" aria-label="Open gift">🎁</button>
+    <p id="hint" style="font-size: 0.85rem; color: #ffd166;">(Click the box!)</p>
+
+    <div class="secret" id="secretBox">
+      <h2>happy Merry Christmas puchkiiiiiiii!🤗🤗🤗🤗🤗🤗🤗 ✨</h2>
+      <p>
+        according to santa claus e bochor bohut khata khatni korchis tai jonno
+        <strong>"amr torof theke treat roilo jokhon dekha hoibe khawabo😁😁😁😁😁"</strong>
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('openBtn');
+    const secret = document.getElementById('secretBox');
+    const hint = document.getElementById('hint');
+
+    btn.addEventListener('click', () => {
+      btn.textContent = '🎉';
+      hint.style.display = 'none';
+      secret.style.display = 'block';
+    });
+
+    // Snowfall effect
+    for (let i = 0; i < 30; i++) {
+      const f = document.createElement('div');
+      f.className = 'flake';
+      f.textContent = '❄';
+      f.style.left = Math.random() * 100 + 'vw';
+      f.style.fontSize = (Math.random() * 12 + 10) + 'px';
+      f.style.animationDuration = (Math.random() * 5 + 4) + 's';
+      f.style.animationDelay = Math.random() * 5 + 's';
+      document.body.appendChild(f);
+    }
+  </script>
+</body>
+</html>
